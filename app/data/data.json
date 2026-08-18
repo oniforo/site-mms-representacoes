@@ -1,0 +1,95 @@
+{
+    "portfolio": {
+        "link": "https://drive.google.com/file/d/1bqESshfDy4mtfrUeYt87wQL62qs5COHC"       
+    },    
+    "social": [
+        {
+            "name": "Instagram",
+            "logo": "/social/instagram.svg",
+            "link": "https://www.instagram.com/mmsrepresentacoes"
+        },
+        {
+            "name": "LinkedIn",
+            "logo": "/social/linkedin.svg",
+            "link": "https://www.linkedin.com/company/mms-representações"
+        }
+    ],
+    "contatos": [
+        [
+            {
+                "nome": "Bruno",
+                "emails": ["coral1.marcelom@gmail.com"],
+                "telefones": ["5521972296769", "5521985672709"]
+            },
+            {
+                "nome": "Bianca",
+                "emails": ["mms.marcelom@gmail.com"],
+                "telefones": ["5521964809145"]
+            }
+        ],
+        [
+            {
+                "nome": "Jorge",
+                "emails": ["vendas.marcelom@gmail.com"],
+                "telefones": ["5521983960150"]
+            },
+            {
+                "nome": "Escritório",
+                "emails": [],
+                "telefones": [
+                    "552138604243",
+                    "552125802761"
+                ]
+            },
+            {
+                "nome": "Marcelo",
+                "emails": [],
+                "telefones": ["5521981446600"]
+            }
+        ]
+    ],
+    "whatsapp": {
+        "contatos": [
+            {
+                "nome": "Bruno",
+                "telefone": "5521972296769"
+            },
+            {
+                "nome": "Bianca",
+                "telefone": "5521964809145"
+            },
+            {
+                "nome": "Jorge",
+                "telefone": "5521983960150"
+            }
+        ],
+        "logo": "/social/whatsapp.svg",
+        "link": "https://wa.me"
+    },
+    "meta": {
+        "endereco": [
+            "R. São Januário, 918 - São Cristóvão",
+            "Rio de Janeiro - RJ, 20921-005"
+        ],
+        "nome": "MMS Representações Ltda.",
+        "cnpj": "09.599.782/0001-00"
+    },
+    "secoes": [
+        {
+            "nome": "Home",
+            "id": "#home"
+        },
+        {
+            "nome": "Sobre nós",
+            "id": "#about"
+        },
+        {
+            "nome": "Portfólio",
+            "id": "#portfolio"
+        },
+        {
+            "nome": "Contato",
+            "id": "#contact"
+        }
+    ]
+}

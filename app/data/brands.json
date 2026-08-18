@@ -1,0 +1,39 @@
+[
+    {
+        "nome": "Coral",
+        "logo": "/brands/coral.png",
+        "bullets": [
+            "Tinta esmalte e acrílica",
+            "Massa corrida",
+            "Selador acrílico"
+        ]
+    },
+    {
+        "nome": "SIL",
+        "logo": "/brands/sil.png",
+        "bullets": [
+            "Cabo Flexsil 750V de até 300mm",
+            "Cabo Flexível Silnax 0,6/1 kV HEPR 90 ºC de até 5x16mm",
+            "Cabo Flexível Atoxsil 750V de até 300mm"
+        ]
+    },
+    {
+        "nome": "Fortlev",
+        "logo": "/brands/fortlev.png",
+        "bullets": [
+            "Caixas d'água de até 15 mil litros",
+            "Tanques de até 30 mil litros",
+            "Tubos e conexões prediais"
+        ]
+    },
+    {
+        "nome": "Mactra",
+        "logo": "/brands/mactra.png",
+        "bullets": [
+            "Impermeabilizantes",
+            "Vedações",
+            "Massas de reparo",
+            "Aditivos"
+        ]
+    }
+]
