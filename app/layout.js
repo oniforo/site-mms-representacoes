@@ -1,30 +1,49 @@
-import localFont from "next/font/local";
+import { Archivo, IBM_Plex_Mono } from "next/font/google";
+
 import "./globals.css";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
-  weight: "100 900",
-});
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
-  weight: "100 900",
+// Archivo ships a width axis — the display voice runs expanded, the body stays normal.
+const archivo = Archivo({
+  subsets: ["latin"],
+  axes: ["wdth"],
+  variable: "--font-archivo",
+  display: "swap",
 });
 
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-mono",
+  display: "swap",
+});
+
+const description =
+  "A MMS Representações atua principalmente no setor de materiais de construção, oferecendo soluções de alta qualidade diretamente das principais fábricas do Brasil.";
+
 export const metadata = {
-  title: "MMS Representações",
-  description: "A MMS Representações atua principalmente no setor de materiais de construção, oferecendo soluções de alta qualidade diretamente das principais fábricas do Brasil.",
+  metadataBase: new URL("https://www.mmsrepresentacoesrj.com.br"),
+  title: {
+    default: "MMS Representações",
+    template: "%s | MMS Representações",
+  },
+  description,
+  openGraph: {
+    title: "MMS Representações",
+    description,
+    locale: "pt_BR",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth scroll-pt-24">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    // The font variables live on <html> so Tailwind's preflight, which sets
+    // font-family there, can actually resolve them.
+    <html
+      lang="pt-BR"
+      className={`${archivo.variable} ${plexMono.variable} scroll-smooth scroll-pt-20`}
+    >
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }

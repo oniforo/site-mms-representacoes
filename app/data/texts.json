@@ -1,26 +1,59 @@
 {
-    "section1": {
-        "title": "MMS Representações",
-        "text": "Fundada em 26 de maio de 2008, nossa empresa de representações comerciais atua principalmente no setor de materiais de construção, oferecendo aos nossos clientes soluções de alta qualidade diretamente das principais fábricas do Brasil. Representamos grandes marcas renomadas, como Akzo Nobel (Tintas Coral), SIL (fios e cabos elétricos) e Fortlev (caixas d'água, tubos e conexões), além de outras empresas líderes dos seus setores, garantindo uma ampla variedade de produtos confiáveis e com excelente custo-benefício."
+    "hero": {
+        "eyebrow": "Representação comercial · Rio de Janeiro · desde 2008",
+        "title": "Direto das principais fábricas do Brasil para a sua obra.",
+        "lede": "Representamos Akzo Nobel (Tintas Coral), SIL (fios e cabos elétricos), Fortlev (caixas d'água, tubos e conexões) e Mactra no setor de materiais de construção — produtos confiáveis, com excelente custo-benefício.",
+        "primary": "Falar com um representante",
+        "secondary": "Ver catálogo completo",
+        "rail": {
+            "caption": "Sem intermediários entre a fábrica e a sua obra.",
+            "nodes": [
+                { "label": "Fábrica", "from": "brands" },
+                { "label": "MMS", "detail": "Representação comercial" },
+                { "label": "Sua obra", "detail": "Entrega direta, prazo reduzido" }
+            ]
+        }
     },
-    "section2": {
+    "about": {
+        "eyebrow": "Por que comprar direto da fábrica",
         "title": "Atendimento ágil, preços competitivos, prazos reduzidos.",
-        "text": "Trabalhar com produtos direto de fábrica traz inúmeras vantagens para nossos clientes. Além de contar com produtos de qualidade comprovada, você tem acesso a preços mais competitivos, prazos de entrega reduzidos e maior controle sobre o estoque. Esse modelo de negócios permite uma compra eficiente, com menos intermediários, assegurando agilidade no atendimento e garantindo que o produto chegue até você com rapidez e segurança."
-    },
-    "section3": {
-        "text": "Nosso compromisso é proporcionar um atendimento personalizado, ágil e eficiente, sempre focado nas necessidades dos nossos parceiros comerciais. Ao longo de mais de 15 anos de experiência no mercado, construímos uma sólida reputação por entregar resultados consistentes, valorizando a transparência e a ética em todas as nossas relações.",
-        "highlights": [
-            "personalizado, ágil e eficiente",
-            "resultados consistentes",
-            "a transparência e a ética"
+        "text": "Trabalhar com produtos direto de fábrica traz inúmeras vantagens para nossos clientes. Além de contar com produtos de qualidade comprovada, você tem acesso a preços mais competitivos, prazos de entrega reduzidos e maior controle sobre o estoque. Esse modelo de negócios permite uma compra eficiente, com menos intermediários, assegurando agilidade no atendimento e garantindo que o produto chegue até você com rapidez e segurança.",
+        "history": "Fundada em 26 de maio de 2008, nossa empresa de representações comerciais atua principalmente no setor de materiais de construção, oferecendo aos nossos clientes soluções de alta qualidade diretamente das principais fábricas do Brasil. Representamos grandes marcas renomadas, como Akzo Nobel (Tintas Coral), SIL (fios e cabos elétricos) e Fortlev (caixas d'água, tubos e conexões), além de outras empresas líderes dos seus setores, garantindo uma ampla variedade de produtos confiáveis e com excelente custo-benefício.",
+        "stats": [
+            { "kind": "since", "value": 2008, "label": "anos de mercado" },
+            { "value": "+20 mil", "label": "obras realizadas" },
+            { "value": "+4 mil", "label": "clientes satisfeitos" }
         ]
     },
-    "section4": {},
-    "section5": {
-        "text": "Com nossa equipe especializada, garantimos que o processo de compra seja prático e direto, proporcionando uma experiência diferenciada e vantajosa para o seu negócio.",
-        "highlights": [
-            "prático e direto",
-            "experiência diferenciada e vantajosa"
-        ]
+    "brands": {
+        "eyebrow": "Quem representamos",
+        "title": "Fábricas e linhas de produto",
+        "action": "Ver catálogo completo"
+    },
+    "contact": {
+        "eyebrow": "Linha direta",
+        "title": "Fale com um representante",
+        "text": "Escolha um contato para chamar no WhatsApp ou ligar.",
+        "whatsapp": "Chamar no WhatsApp"
+    },
+    "quotes": [
+        {
+            "text": "Nosso compromisso é proporcionar um atendimento personalizado, ágil e eficiente, sempre focado nas necessidades dos nossos parceiros comerciais. Ao longo de mais de 15 anos de experiência no mercado, construímos uma sólida reputação por entregar resultados consistentes, valorizando a transparência e a ética em todas as nossas relações.",
+            "highlights": [
+                "personalizado, ágil e eficiente",
+                "resultados consistentes",
+                "a transparência e a ética"
+            ]
+        },
+        {
+            "text": "Com nossa equipe especializada, garantimos que o processo de compra seja prático e direto, proporcionando uma experiência diferenciada e vantajosa para o seu negócio.",
+            "highlights": [
+                "prático e direto",
+                "experiência diferenciada e vantajosa"
+            ]
+        }
+    ],
+    "og": {
+        "title": "Direto da fábrica para a sua obra"
     }
 }

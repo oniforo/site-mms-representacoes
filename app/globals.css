@@ -2,8 +2,87 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  :root {
+    --focus-ring: #2C3AD6;
+  }
+
+  /* Dark fields flip the focus ring so it stays visible against ink. */
+  .on-ink {
+    --focus-ring: #FD7014;
+  }
+
+  body {
+    @apply bg-white text-ink;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: #FD7014;
+    color: #0F1330;
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  /* Archivo carries a width axis; expanding it is the display voice. */
+  .wdth-wide {
+    font-variation-settings: "wdth" 122;
+  }
+
+  .wdth-expanded {
+    font-variation-settings: "wdth" 112;
+  }
+
+  .label {
+    @apply font-mono text-xs uppercase tracking-label;
+  }
+}
+
+/* The supply-chain rail: draws itself once, left to right. */
+@keyframes rail-draw-x {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@keyframes rail-draw-y {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+
+@keyframes node-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.rail-x {
+  transform-origin: left center;
+  animation: rail-draw-x 900ms cubic-bezier(0.2, 0.8, 0.2, 1) 150ms both;
+}
+
+.rail-y {
+  transform-origin: center top;
+  animation: rail-draw-y 900ms cubic-bezier(0.2, 0.8, 0.2, 1) 150ms both;
+}
+
+.rail-node {
+  animation: node-in 500ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

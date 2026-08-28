@@ -1,116 +1,115 @@
 import Image from 'next/image'
 
 import { Container, Logo } from './Utils'
-import { year, formatPhone, openLink } from '../utils'
+import { mapsLink, year } from '../utils'
 
+const columnTitle = 'label text-steel'
 
-const Social = ({ social }) => (
-    <div
-        onClick={() => openLink(social.link)}
-        className='cursor-pointer'
-    >
-        <Image src={social.logo} width={48} height={48} />
-    </div>
-)
-
-const Contact = ({ contact }) => (
-    <div>
-        <div className='font-semibold mt-4'>
-            {contact.nome}
-        </div>
-        {
-            contact.emails.map(email => (
-                <a key={email} href={`mailto:${email}`}>
-                    <div>{email}</div>
-                </a>
-            ))
-        }
-        {
-            contact.telefones.map(tel => {
-                const a = formatPhone(tel)
-                return (
-                    <a key={tel} href={`tel:+${tel}`}>
-                        <div>{a}</div>
-                    </a>
-                )
-            })
-        }
-    </div>
-)
-
-const FooterSection = ({ children, title }) => (
-    <div className='mb-4'>
-        <div className='font-bold'>{title}</div>
-        {children}
+const Credit = () => (
+    <div className='flex items-center gap-3 font-mono text-xs text-steel'>
+        <span>Desenvolvido por Gabriel Orofino</span>
+        <span className='flex items-center gap-2'>
+            <a
+                href='https://nextjs.org/'
+                target='_blank'
+                rel='noopener noreferrer'
+                aria-label='Next.js'
+                className='opacity-70 transition-opacity hover:opacity-100'
+            >
+                <Image src='/social/nextjs.svg' alt='' width={16} height={16} />
+            </a>
+            <a
+                href='https://linkedin.com/in/g-orofino'
+                target='_blank'
+                rel='noopener noreferrer'
+                aria-label='LinkedIn de Gabriel Orofino'
+                className='opacity-70 transition-opacity hover:opacity-100'
+            >
+                <Image src='/social/linkedin.svg' alt='' width={16} height={16} />
+            </a>
+            <a
+                href='mailto:g.orofino@protonmail.com'
+                aria-label='E-mail de Gabriel Orofino'
+                className='opacity-70 transition-opacity hover:opacity-100'
+            >
+                <Image src='/social/mail.svg' alt='' width={16} height={16} />
+            </a>
+        </span>
     </div>
 )
 
 const Footer = ({ data }) => {
+
+    const endereco = data.meta.endereco.join(', ')
+
     return (
-        <footer id='contact'>
+        <footer className='border-t-2 border-ink bg-paper'>
             <Container>
-                <div className='pt-8'>
-                    <div className='flex flex-col sm:flex-row mx-8'>
 
-                        <div className='sm:w-2/5'>
+                <div className='grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-4'>
 
-                            <FooterSection title='MMS Representações'>
-                                <div>
-                                    {
-                                        data.secoes.map(s => (
-                                            <a key={s.id} href={s.id} className='block'>{s.nome}</a>
-                                        ))
-                                    }
-                                </div>
-                            </FooterSection>
-
-                            <FooterSection title='Redes sociais'>
-                                <div className='flex'>
-                                    {
-                                        data.social.map(s => <Social key={s.name} social={s} />)
-                                    }
-                                </div>
-                            </FooterSection>
-
-                            <FooterSection title='Onde estamos'>
-                                <div>{data.meta.endereco[0]}</div>
-                                <div>{data.meta.endereco[1]}</div>
-                            </FooterSection>
-
-                        </div>
-
-                        <div className='sm:w-3/5'>
-
-                            <FooterSection title='Contatos'>
-                                <div className='grid sm:grid-cols-2'>
-                                    <div>
-                                        {
-                                            data.contatos[0].map(c =>
-                                                <Contact key={c.nome} contact={c} />
-                                            )
-                                        }
-                                    </div>
-                                    <div>
-                                        {
-                                            data.contatos[1].map(c =>
-                                                <Contact key={c.nome} contact={c} />
-                                            )
-                                        }
-                                    </div>
-                                </div>
-                            </FooterSection>
-
-                        </div>
-
+                    <div>
+                        <Logo className='h-9 w-auto' />
+                        <p className='mt-6 font-mono text-sm text-steel'>{data.meta.nome}</p>
                     </div>
-                    <div className='flex flex-col items-center border-t p-2 mt-8 text-sm'>
-                        <div className='text-center mb-4'>
-                            <div>&copy; {year} {data.meta.nome}</div>
-                            <div>CNPJ {data.meta.cnpj}. Todos os direitos reservados</div>
-                        </div>
-                        <Logo />
+
+                    <nav aria-label='Rodapé'>
+                        <p className={columnTitle}>Navegação</p>
+                        <ul className='mt-4 space-y-2'>
+                            {
+                                data.secoes.map(secao => (
+                                    <li key={secao.id}>
+                                        <a href={secao.id} className='hover:text-brand hover:underline'>
+                                            {secao.nome}
+                                        </a>
+                                    </li>
+                                ))
+                            }
+                        </ul>
+                    </nav>
+
+                    <div>
+                        <p className={columnTitle}>Onde estamos</p>
+                        <a
+                            href={mapsLink(endereco)}
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            className='mt-4 block hover:text-brand hover:underline'
+                        >
+                            {data.meta.endereco.map(linha => <span key={linha} className='block'>{linha}</span>)}
+                        </a>
                     </div>
+
+                    <div>
+                        <p className={columnTitle}>Redes sociais</p>
+                        <ul className='mt-4 flex gap-4'>
+                            {
+                                data.social.map(social => (
+                                    <li key={social.name}>
+                                        <a
+                                            href={social.link}
+                                            target='_blank'
+                                            rel='noopener noreferrer'
+                                            aria-label={social.name}
+                                            className='block opacity-80 transition-opacity hover:opacity-100'
+                                        >
+                                            <Image src={social.logo} alt='' width={32} height={32} />
+                                        </a>
+                                    </li>
+                                ))
+                            }
+                        </ul>
+                    </div>
+
                 </div>
+
+                <div className='flex flex-col gap-4 border-t border-line py-6 sm:flex-row sm:items-center sm:justify-between'>
+                    <p className='font-mono text-xs text-steel'>
+                        &copy; {year} {data.meta.nome} · CNPJ {data.meta.cnpj}
+                    </p>
+                    <Credit />
+                </div>
+
             </Container>
         </footer>
     )
