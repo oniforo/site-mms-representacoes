@@ -7,4 +7,11 @@ export const formatPhone = phone => {
 	return `(${ddd}) ${tel.slice(0, pos)}-${tel.slice(pos)}`
 }
 
-export const openLink = link => window.open(link, '_blank')
+export const whatsappLink = (name, phone) => {
+	const fname = name.split(' ')[0]
+	const text = `Olá, ${fname}! Gostaria de solicitar um orçamento.`
+	return encodeURI(`https://wa.me/${phone}?text=${text}`)
+}
+
+export const mapsLink = address =>
+	`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`
