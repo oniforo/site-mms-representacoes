@@ -21,7 +21,7 @@ const description =
   "A MMS Representações atua principalmente no setor de materiais de construção, oferecendo soluções de alta qualidade diretamente das principais fábricas do Brasil.";
 
 export const metadata = {
-  metadataBase: new URL("https://mms-representacoes-nextjs.vercel.app"),
+  metadataBase: new URL("https://www.mmsrepresentacoesrj.com.br"),
   title: {
     default: "MMS Representações",
     template: "%s | MMS Representações",
